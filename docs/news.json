@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T02:27:07.410142+09:00",
+  "updated_at": "2026-11-30T12:59:38.098032+09:00",
   "news": [
     {
       "company": "株式会社ゼロボード",
@@ -112,6 +112,14 @@
       "url": "https://www.zeroboard.jp/news/20260917",
       "is_new": false,
       "id": "182053c20926"
+    },
+    {
+      "company": "積水化学工業株式会社",
+      "company_url": "https://www.sekisui.co.jp/news/2026/",
+      "text": "コーポレートサイトを刷新し、積水化学グループとしての情報発信を強化 ～SEKISUIブランドのイメージ統一に向けた基盤を構築～",
+      "url": "https://www.sekisui.co.jp/news/2026/2020523_50671.html",
+      "is_new": true,
+      "id": "fb6a5e947cdc"
     },
     {
       "company": "積水化学工業株式会社",
@@ -338,14 +346,6 @@
       "id": "6836f2e9de8b"
     },
     {
-      "company": "積水化学工業株式会社",
-      "company_url": "https://www.sekisui.co.jp/news/2026/",
-      "text": "大型建物用雨といに関する特許権侵害に対する仮処分命令の発令について",
-      "url": "https://www.sekisui.co.jp/news/2026/2012989_50671.html",
-      "is_new": false,
-      "id": "6366b9d1c08f"
-    },
-    {
       "company": "工藤建設株式会社",
       "company_url": "https://www.kudo.co.jp/news/",
       "text": "2026.11.26 お知らせ 「ニッセイ・ふるさと寄付型ローン」契約締結に関するお知らせ",
@@ -440,6 +440,14 @@
       "url": "https://www.kudo.co.jp/news/",
       "is_new": false,
       "id": "8825e5e9daec"
+    },
+    {
+      "company": "パーソルビジネスプロセスデザイン株式会社",
+      "company_url": "https://www.persol-bd.co.jp/news/",
+      "text": "2026.11.30 NEW イベント・キャンペーン 「神戸名谷ワークラボAOZORA」開所7周年 地域とともにつくる「SORAIROFES」を12月6日に開催",
+      "url": "https://www.persol-bd.co.jp/news/20261130/",
+      "is_new": true,
+      "id": "a2feff7bfebc"
     },
     {
       "company": "パーソルビジネスプロセスデザイン株式会社",
@@ -592,14 +600,6 @@
       "url": "https://www.persol-bd.co.jp/news/20261007-1/",
       "is_new": false,
       "id": "1551a6516a21"
-    },
-    {
-      "company": "パーソルビジネスプロセスデザイン株式会社",
-      "company_url": "https://www.persol-bd.co.jp/news/",
-      "text": "2026.10.06 サービス パーソルビジネスプロセスデザイン、三十三銀行と三重県内の中小企業支援を目的とした業務提携を開始",
-      "url": "https://www.persol-bd.co.jp/news/20261006/",
-      "is_new": false,
-      "id": "7738e38b9fef"
     }
   ]
 }
