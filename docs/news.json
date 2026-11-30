@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T12:59:38.098032+09:00",
+  "updated_at": "2026-11-30T22:12:15.248289+09:00",
   "news": [
     {
       "company": "株式会社ゼロボード",
@@ -118,7 +118,7 @@
       "company_url": "https://www.sekisui.co.jp/news/2026/",
       "text": "コーポレートサイトを刷新し、積水化学グループとしての情報発信を強化 ～SEKISUIブランドのイメージ統一に向けた基盤を構築～",
       "url": "https://www.sekisui.co.jp/news/2026/2020523_50671.html",
-      "is_new": true,
+      "is_new": false,
       "id": "fb6a5e947cdc"
     },
     {
@@ -446,7 +446,7 @@
       "company_url": "https://www.persol-bd.co.jp/news/",
       "text": "2026.11.30 NEW イベント・キャンペーン 「神戸名谷ワークラボAOZORA」開所7周年 地域とともにつくる「SORAIROFES」を12月6日に開催",
       "url": "https://www.persol-bd.co.jp/news/20261130/",
-      "is_new": true,
+      "is_new": false,
       "id": "a2feff7bfebc"
     },
     {
