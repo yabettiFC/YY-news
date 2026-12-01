@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T20:33:33.736144+09:00",
+  "updated_at": "2026-12-02T05:41:27.440028+09:00",
   "news": [
     {
       "company": "株式会社ゼロボード",
@@ -32,6 +32,22 @@
       "url": "https://www.zeroboard.jp/news/information",
       "is_new": false,
       "id": "e4e2bc51433f"
+    },
+    {
+      "company": "株式会社ゼロボード",
+      "company_url": "https://www.zeroboard.jp/news",
+      "text": "メディア掲載 2026.12.01 東洋経済オンラインにて「The Zeroboard Day 2026」のレポートが掲載されました 全ニュース",
+      "url": "https://www.zeroboard.jp/news/20261201",
+      "is_new": true,
+      "id": "f22ccc9d3c33"
+    },
+    {
+      "company": "株式会社ゼロボード",
+      "company_url": "https://www.zeroboard.jp/news",
+      "text": "メディア掲載 2026.11.24 オシジョブ「日本AI人材研究所」に代表インタビューが掲載されました 全ニュース",
+      "url": "https://www.zeroboard.jp/news/620",
+      "is_new": true,
+      "id": "4ca41bfa51ee"
     },
     {
       "company": "株式会社ゼロボード",
@@ -98,27 +114,11 @@
       "id": "08250d5fc069"
     },
     {
-      "company": "株式会社ゼロボード",
-      "company_url": "https://www.zeroboard.jp/news",
-      "text": "プレスリリース 2026.10.19 ゼロボード、AI機能「Dr.Zero」の大幅刷新と「Zeroboard Headless」構想を発表 全ニュース",
-      "url": "https://www.zeroboard.jp/news/20261019",
-      "is_new": false,
-      "id": "85e9b494a2c7"
-    },
-    {
-      "company": "株式会社ゼロボード",
-      "company_url": "https://www.zeroboard.jp/news",
-      "text": "プレスリリース 2026.09.17 ゼロボード総研所長 待場智雄が、APEC関連会合の基調講演に登壇 全ニュース 海外関連ニュース",
-      "url": "https://www.zeroboard.jp/news/20260917",
-      "is_new": false,
-      "id": "182053c20926"
-    },
-    {
       "company": "積水化学工業株式会社",
       "company_url": "https://www.sekisui.co.jp/news/2026/",
       "text": "フィルム型ペロブスカイト太陽電池の普及に向けたパートナーシップ協定を締結",
       "url": "https://www.sekisui.co.jp/news/2026/2020575_50671.html",
-      "is_new": true,
+      "is_new": false,
       "id": "1b0d5528a7cc"
     },
     {
@@ -126,7 +126,7 @@
       "company_url": "https://www.sekisui.co.jp/news/2026/",
       "text": "北米におけるCVC活動をさらに強化 Cassandra Carothers氏が北米地域統括会社のCVCディレクターに就任",
       "url": "https://www.sekisui.co.jp/news/2026/2020622_50671.html",
-      "is_new": true,
+      "is_new": false,
       "id": "6f93f3c7efc4"
     },
     {
@@ -446,7 +446,7 @@
       "company_url": "https://www.persol-bd.co.jp/news/",
       "text": "2026.12.01 NEW イベント・キャンペーン 神戸名谷ワークラボAOZORA 神戸市須磨区、流通科学大学とともに産官学連携の社会共創イベント「名谷赤道いろどり祭」を12月13日開催",
       "url": "https://www.persol-bd.co.jp/news/20261201-2/",
-      "is_new": true,
+      "is_new": false,
       "id": "0fbfd915a4f7"
     },
     {
