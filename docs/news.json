@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T13:03:53.304268+09:00",
+  "updated_at": "2026-12-07T21:55:48.829476+09:00",
   "news": [
     {
       "company": "株式会社ゼロボード",
@@ -32,6 +32,14 @@
       "url": "https://www.zeroboard.jp/news/information",
       "is_new": false,
       "id": "e4e2bc51433f"
+    },
+    {
+      "company": "株式会社ゼロボード",
+      "company_url": "https://www.zeroboard.jp/news",
+      "text": "トピックス 2026.12.07 ゼロボードが運営するユーザーコミュニティ「All Aboard!」にて、SSBJ対応をテーマとした少人数制情報交換会（東京）を開催 全ニュース",
+      "url": "https://www.zeroboard.jp/news/20261207",
+      "is_new": true,
+      "id": "395bae95eb7e"
     },
     {
       "company": "株式会社ゼロボード",
@@ -104,14 +112,6 @@
       "url": "https://www.zeroboard.jp/news/20261022",
       "is_new": false,
       "id": "67a3cb6d7d57"
-    },
-    {
-      "company": "株式会社ゼロボード",
-      "company_url": "https://www.zeroboard.jp/news",
-      "text": "プレスリリース 2026.10.21 タイ国営エネルギー最大手PTTとゼロボード、イノベーションと新規事業連携を通じた脱炭素ソリューションの推進に向けMOUを締結 全ニュース 海外関連ニュース",
-      "url": "https://www.zeroboard.jp/news/20261021",
-      "is_new": false,
-      "id": "08250d5fc069"
     },
     {
       "company": "積水化学工業株式会社",
