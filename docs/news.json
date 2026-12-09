@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T06:10:12.419240+09:00",
+  "updated_at": "2026-12-09T16:30:51.480033+09:00",
   "news": [
     {
       "company": "株式会社ゼロボード",
@@ -112,6 +112,14 @@
       "url": "https://www.zeroboard.jp/news/20261022",
       "is_new": false,
       "id": "67a3cb6d7d57"
+    },
+    {
+      "company": "積水化学工業株式会社",
+      "company_url": "https://www.sekisui.co.jp/news/2026/",
+      "text": "第110回日本陸上競技選手権大会において女子10000mで山﨑りさ選手が4位、楠莉奈選手が8位に入賞",
+      "url": "https://www.sekisui.co.jp/news/2026/2020986_50671.html",
+      "is_new": true,
+      "id": "d40496b65be0"
     },
     {
       "company": "積水化学工業株式会社",
@@ -336,14 +344,6 @@
       "url": "https://www.sekisui.co.jp/news/2026/2013012_50671.html",
       "is_new": false,
       "id": "c57d76842b12"
-    },
-    {
-      "company": "積水化学工業株式会社",
-      "company_url": "https://www.sekisui.co.jp/news/2026/",
-      "text": "令和8年熊本地震の被害に対する支援について",
-      "url": "https://www.sekisui.co.jp/news/2026/2013009_50671.html",
-      "is_new": false,
-      "id": "4d1c4fab81bf"
     },
     {
       "company": "工藤建設株式会社",
