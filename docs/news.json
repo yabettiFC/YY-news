@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T02:54:02.028473+09:00",
+  "updated_at": "2026-12-11T11:20:52.709564+09:00",
   "news": [
     {
       "company": "株式会社ゼロボード",
@@ -444,6 +444,14 @@
     {
       "company": "パーソルビジネスプロセスデザイン株式会社",
       "company_url": "https://www.persol-bd.co.jp/news/",
+      "text": "2026.12.11 NEW サービス パーソルビジネスプロセスデザイン、JERAの電力需給運用の業務可視化から改善提案・実行まで支援 2026年1月から9月の実績で1,502時間の業務時間削減を実現",
+      "url": "https://www.persol-bd.co.jp/news/20261211/",
+      "is_new": true,
+      "id": "5cb98bc0ec6a"
+    },
+    {
+      "company": "パーソルビジネスプロセスデザイン株式会社",
+      "company_url": "https://www.persol-bd.co.jp/news/",
       "text": "2026.12.01 NEW イベント・キャンペーン 神戸名谷ワークラボAOZORA 神戸市須磨区、流通科学大学とともに産官学連携の社会共創イベント「名谷赤道いろどり祭」を12月13日開催",
       "url": "https://www.persol-bd.co.jp/news/20261201-2/",
       "is_new": false,
@@ -592,14 +600,6 @@
       "url": "https://www.persol-bd.co.jp/news/20261013/",
       "is_new": false,
       "id": "be89a9dcaf83"
-    },
-    {
-      "company": "パーソルビジネスプロセスデザイン株式会社",
-      "company_url": "https://www.persol-bd.co.jp/news/",
-      "text": "2026.10.07 サービス パーソルビジネスプロセスデザイン、AIエージェントの活用定着から運用高度化まで支援する「Copilot Studio定着支援伴走ヘルプデスクサービス」を提供開始",
-      "url": "https://www.persol-bd.co.jp/news/20261007/",
-      "is_new": false,
-      "id": "63904c9a98d7"
     }
   ]
 }
