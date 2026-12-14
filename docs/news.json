@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T19:32:04.838812+09:00",
+  "updated_at": "2026-12-15T03:49:58.198554+09:00",
   "news": [
     {
       "company": "株式会社ゼロボード",
@@ -38,7 +38,7 @@
       "company_url": "https://www.zeroboard.jp/news",
       "text": "トピックス 2026.12.14 ゼロボードが運営するユーザーコミュニティ「All Aboard!」にて、「来年度CDP回答・早期開示を見据えた実務対応」をテーマとした、専門家を交えた座談会を開催 全ニュース",
       "url": "https://www.zeroboard.jp/news/20261214",
-      "is_new": true,
+      "is_new": false,
       "id": "bdb418fe6540"
     },
     {
@@ -446,7 +446,7 @@
       "company_url": "https://www.persol-bd.co.jp/news/",
       "text": "2026.12.14 NEW サービス 採用できない時代の新たな選択肢「BPO×DX」 長崎県内の中小企業を支えるコンソーシアム「BPOながさき」を設立",
       "url": "https://www.persol-bd.co.jp/news/20261214/",
-      "is_new": true,
+      "is_new": false,
       "id": "36c3eab23fe2"
     },
     {
@@ -470,7 +470,7 @@
       "company_url": "https://www.persol-bd.co.jp/news/",
       "text": "2026.11.30 イベント・キャンペーン 「神戸名谷ワークラボAOZORA」開所7周年 地域とともにつくる「SORAIROFES」を12月6日に開催",
       "url": "https://www.persol-bd.co.jp/news/20261130/",
-      "is_new": true,
+      "is_new": false,
       "id": "27f651d0cdbd"
     },
     {
