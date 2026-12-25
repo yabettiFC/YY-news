@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T11:55:16.820570+09:00",
+  "updated_at": "2026-12-25T19:02:39.063503+09:00",
   "news": [
     {
       "company": "株式会社ゼロボード",
@@ -118,7 +118,7 @@
       "company_url": "https://www.sekisui.co.jp/news/2026/",
       "text": "「第24回 高校生・高専生科学技術チャレンジ（JSEC2026）」で「積水化学工業賞」を決定",
       "url": "https://www.sekisui.co.jp/news/2026/2021648_50671.html",
-      "is_new": true,
+      "is_new": false,
       "id": "d5ecfee5726a"
     },
     {
@@ -444,6 +444,14 @@
     {
       "company": "パーソルビジネスプロセスデザイン株式会社",
       "company_url": "https://www.persol-bd.co.jp/news/",
+      "text": "2026.12.24 NEW メディア掲載 「長崎県内の中小企業を支えるコンソーシアム『BPOながさき』を設立」がメディアに取り上げられました",
+      "url": "https://www.persol-bd.co.jp/news/20261224/",
+      "is_new": true,
+      "id": "d63f4e427027"
+    },
+    {
+      "company": "パーソルビジネスプロセスデザイン株式会社",
+      "company_url": "https://www.persol-bd.co.jp/news/",
       "text": "2026.12.14 NEW サービス 採用できない時代の新たな選択肢「BPO×DX」 長崎県内の中小企業を支えるコンソーシアム「BPOながさき」を設立",
       "url": "https://www.persol-bd.co.jp/news/20261214/",
       "is_new": false,
@@ -454,7 +462,7 @@
       "company_url": "https://www.persol-bd.co.jp/news/",
       "text": "2026.12.11 サービス パーソルビジネスプロセスデザイン、JERAの電力需給運用の業務可視化から改善提案・実行まで支援 2026年1月から9月の実績で1,502時間の業務時間削減を実現",
       "url": "https://www.persol-bd.co.jp/news/20261211/",
-      "is_new": true,
+      "is_new": false,
       "id": "f30d802ca1ce"
     },
     {
@@ -592,14 +600,6 @@
       "url": "https://www.persol-bd.co.jp/news/20261021/",
       "is_new": false,
       "id": "333f8d2aa218"
-    },
-    {
-      "company": "パーソルビジネスプロセスデザイン株式会社",
-      "company_url": "https://www.persol-bd.co.jp/news/",
-      "text": "2026.10.14 メディア掲載 「AIエージェントの活用定着から運用高度化まで支援する『Copilot Studio定着支援伴走ヘルプデスクサービス』を提供開始」がメディアに取り上げられました",
-      "url": "https://www.persol-bd.co.jp/news/20261014/",
-      "is_new": false,
-      "id": "6ba1c710732b"
     }
   ]
 }
