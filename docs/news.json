@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T01:09:15.962029+09:00",
+  "updated_at": "2026-12-25T11:55:16.820570+09:00",
   "news": [
     {
       "company": "株式会社ゼロボード",
@@ -112,6 +112,14 @@
       "url": "https://www.zeroboard.jp/news/20261023",
       "is_new": false,
       "id": "327682598eae"
+    },
+    {
+      "company": "積水化学工業株式会社",
+      "company_url": "https://www.sekisui.co.jp/news/2026/",
+      "text": "「第24回 高校生・高専生科学技術チャレンジ（JSEC2026）」で「積水化学工業賞」を決定",
+      "url": "https://www.sekisui.co.jp/news/2026/2021648_50671.html",
+      "is_new": true,
+      "id": "d5ecfee5726a"
     },
     {
       "company": "積水化学工業株式会社",
@@ -338,14 +346,6 @@
       "id": "71daf0c9d289"
     },
     {
-      "company": "積水化学工業株式会社",
-      "company_url": "https://www.sekisui.co.jp/news/2026/",
-      "text": "「WMF_We Make Future」で日本使節団の一員として登壇しました",
-      "url": "https://www.sekisui.co.jp/news/2026/2013021_50671.html",
-      "is_new": false,
-      "id": "be00f152ac02"
-    },
-    {
       "company": "工藤建設株式会社",
       "company_url": "https://www.kudo.co.jp/news/",
       "text": "2026.12.08 お知らせ 第63回全国建設業労働災害防止大会で優良賞受賞",
@@ -452,10 +452,10 @@
     {
       "company": "パーソルビジネスプロセスデザイン株式会社",
       "company_url": "https://www.persol-bd.co.jp/news/",
-      "text": "2026.12.11 NEW サービス パーソルビジネスプロセスデザイン、JERAの電力需給運用の業務可視化から改善提案・実行まで支援 2026年1月から9月の実績で1,502時間の業務時間削減を実現",
+      "text": "2026.12.11 サービス パーソルビジネスプロセスデザイン、JERAの電力需給運用の業務可視化から改善提案・実行まで支援 2026年1月から9月の実績で1,502時間の業務時間削減を実現",
       "url": "https://www.persol-bd.co.jp/news/20261211/",
-      "is_new": false,
-      "id": "5cb98bc0ec6a"
+      "is_new": true,
+      "id": "f30d802ca1ce"
     },
     {
       "company": "パーソルビジネスプロセスデザイン株式会社",

@@ -77,6 +77,11 @@
   "UL Solutions": [],
   "積水化学工業株式会社": [
     {
+      "id": "d5ecfee5726a",
+      "text": "「第24回 高校生・高専生科学技術チャレンジ（JSEC2026）」で「積水化学工業賞」を決定",
+      "url": "https://www.sekisui.co.jp/news/2026/2021648_50671.html"
+    },
+    {
       "id": "93481ec19e88",
       "text": "積水化学、CES 2027「Japanese Longevity」共同ブースに出展 ～ ドローン操作・歩行解析と、椅子に座ってリラックスの度合いを測定するセンサー技術を紹介 ～",
       "url": "https://www.sekisui.co.jp/news/2026/2021236_50671.html"
@@ -215,11 +220,6 @@
       "id": "71daf0c9d289",
       "text": "「KAWASAKI DeepTech Collaboration Pitch」にて、事業会社代表としてリバースピッチに登壇しました",
       "url": "https://www.sekisui.co.jp/news/2026/2013020_50671.html"
-    },
-    {
-      "id": "be00f152ac02",
-      "text": "「WMF_We Make Future」で日本使節団の一員として登壇しました",
-      "url": "https://www.sekisui.co.jp/news/2026/2013021_50671.html"
     }
   ],
   "工藤建設株式会社": [
@@ -292,8 +292,8 @@
       "url": "https://www.persol-bd.co.jp/news/20261214/"
     },
     {
-      "id": "5cb98bc0ec6a",
-      "text": "2026.12.11 NEW サービス パーソルビジネスプロセスデザイン、JERAの電力需給運用の業務可視化から改善提案・実行まで支援 2026年1月から9月の実績で1,502時間の業務時間削減を実現",
+      "id": "f30d802ca1ce",
+      "text": "2026.12.11 サービス パーソルビジネスプロセスデザイン、JERAの電力需給運用の業務可視化から改善提案・実行まで支援 2026年1月から9月の実績で1,502時間の業務時間削減を実現",
       "url": "https://www.persol-bd.co.jp/news/20261211/"
     },
     {
